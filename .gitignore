@@ -1,0 +1,31 @@
+
+# Python cache
+__pycache__/
+*_cache_/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+venv312/
+.venv/
+
+# Environment credentials
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Database backups
+*.backup
+*.dump
+*.bak
